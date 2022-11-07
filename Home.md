@@ -20,6 +20,6 @@ Right now the number patterns are designed for the US 11 digit code, like "18881
 <img src="https://user-images.githubusercontent.com/22040708/200230714-b708c5fe-d729-4824-ba52-577bb0157472.png" width=500 />
 
 Here you can try to send your own AT commands to the modem and get the response. Or you can see the modem response codes without entering the monitor mode.
-
+I used "<|" to mark the end of each line that I received.
 
 
