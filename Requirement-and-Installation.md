@@ -28,11 +28,11 @@ If the driver was not installed, please install the driver with the accompanied 
 If you are using USB modem with 2 ports, connect the line to the port marked "Line", not the one marked "Phone"
 3. Set your Windows power plan to "High Performance" like below: <p>
 ![PowerPlan-Windows-Server](https://user-images.githubusercontent.com/22040708/201394722-2b872404-585d-4e83-aa60-28fef9ce6e05.png) <p>
-As a precaution, you should also disallow windows from turning off USB hub's power in Device Manager like this:
+As a precaution, you should also disallow Windows from turning off USB hub's power in Device Manager like this:
 <img src="https://user-images.githubusercontent.com/22040708/201395357-30c73bcf-b8db-4fd2-9ed3-c1c2e7a66b51.png" width=500 /> <p>
 But usually "High Performance" power plan already took care of this.
 4. Now run the program "Spam Call Filter", if you run it for the first time, it will ask you for the COM port that the modem uses.
-A computer usually a couple or more COM ports. Don't worry about it, just choose one and the program will tell you if that's a valid modem port. <p>
+A computer usually has a couple or more COM ports. Don't worry about it, just choose one and the program will tell you if that's a valid modem port. <p>
 <img src="https://user-images.githubusercontent.com/22040708/201398375-fe676626-0913-4343-b3b1-7fb00218c4e1.png" width=500 /> <p>
 After that, go back to the "Phone Calls" tab, if you see things like this, you are doing fine. <p>
 <img src="https://user-images.githubusercontent.com/22040708/201396240-ea9de35e-877f-40d6-808a-cf682c85437a.png" width=500 /> <p>
